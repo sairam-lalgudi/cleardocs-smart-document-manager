@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Turn a product idea into a reviewable PRD and an evaluation plan.">
+  <title>Briefly — AI Product Copilot</title><link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="top"><a class="brand" href="/">briefly<span>.</span></a><span class="tag">PRODUCT DISCOVERY WORKSPACE</span></header>
+  <main>
+    <section class="hero"><p class="eyebrow">FROM AMBIGUITY TO A TESTABLE PLAN</p><h1>Make the next product decision<br><em>with more clarity.</em></h1><p class="sub">Turn a rough feature brief into a structured PRD, user stories, product metrics and an evaluation plan.</p></section>
+    <section class="workspace">
+      <form id="brief-form" class="panel">
+        <div class="panel-head"><div><p class="eyebrow">01 / INPUT</p><h2>Describe the opportunity</h2></div><span class="step">4 FIELDS</span></div>
+        <label>Feature or product idea<input name="feature" required placeholder="e.g. Support ticket summariser"></label>
+        <label>What user problem are you solving?<textarea name="problem" required rows="3" placeholder="Users spend too much time reading long support threads..."></textarea></label>
+        <label>Who is the target user?<input name="audience" placeholder="e.g. Customer support agents"></label>
+        <label>Constraints or context <span class="optional">OPTIONAL</span><textarea name="constraints" rows="2" placeholder="Existing tools, platform, privacy or time constraints..."></textarea></label>
+        <button id="generate" type="submit">Generate product brief <span>↗</span></button>
+        <p class="hint">No API key? Explore with a clearly labelled demo output. Add OPENAI_API_KEY to enable live generation.</p>
+      </form>
+      <section class="panel output" aria-live="polite">
+        <div class="panel-head"><div><p class="eyebrow">02 / OUTPUT</p><h2>Your product plan</h2></div><span id="mode" class="step">AWAITING BRIEF</span></div>
+        <div id="empty" class="empty"><div class="spark">✳</div><h3>A good brief is a starting point.</h3><p>Your PRD, prioritised stories, metrics and test cases will appear here.</p></div>
+        <div id="results" hidden></div>
+        <p id="error" class="error" hidden></p>
+      </section>
+    </section>
+    <footer>Briefly · Human review stays in the loop. Generated plans are drafts, not decisions.</footer>
+  </main>
+  <script src="/app.js"></script>
+</body></html>
