@@ -1,53 +1,93 @@
 # ClearDocs — Smart Document Template Manager
 
-A small Node.js learning project demonstrating structured digital templates, configurable fields, a simple review/approval state machine, revision numbering, status tracking, and an audit trail. It is a local demonstration app only; it is **not** a validated electronic records system and is not intended for regulated or production use.
+ClearDocs is a lightweight document template management prototype built with Node.js, HTML, CSS and JavaScript. It demonstrates how structured templates can be created, submitted for review, approved and tracked through an activity log.
 
-## Run locally
+## Features
 
-Requirements: Node.js 18+
+- **Template management:** Create and manage document templates.
+- **Configurable fields:** Support text, date, number, select and textarea fields.
+- **Input validation:** Validate required fields and submitted data.
+- **Review workflow:** Move templates through Draft, In Review, Reviewed and Approved states.
+- **Revision management:** Create new revisions of existing templates.
+- **Activity tracking:** Record template creation and workflow actions in an audit-style log.
+- **Dashboard:** View template counts and workflow statuses.
+- **Search and filtering:** Find templates by name, department or status.
+
+## Technology Stack
+
+- Backend: Node.js (native HTTP server)
+- Frontend: HTML, CSS, JavaScript
+- Data persistence: JSON file storage
+- Version control: Git and GitHub
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js installed on your system.
+
+### Installation
+
+Clone the repository:
 
 ```bash
-npm start
+git clone https://github.com/sairam-lalgudi/cleardocs-smart-document-manager.git
 ```
 
-Open http://localhost:3000. No third-party npm packages are required. Data is stored in `data/store.json` and seeded with two sample templates on first run.
+Navigate into the project:
 
-## Main features
+```bash
+cd cleardocs-smart-document-manager
+```
 
-- Create templates with text, date, number, dropdown, and long-text fields.
-- Mark fields as required and configure dropdown options.
-- Track Draft → In Review → Reviewed → Approved workflow.
-- Return a reviewed template to Draft when changes are requested.
-- Create a new numbered Draft revision from an Approved template.
-- Record creation, updates, workflow decisions, approvals, and revisions in an audit log.
-- Search and filter templates by status and department/name.
-- Basic server-side validation and JSON API error responses.
+Start the application:
 
-## API
+```bash
+node server.js
+```
 
-- `GET /api/health`
-- `GET /api/templates`
-- `POST /api/templates`
-- `PATCH /api/templates/:id` (edit Draft)
-- `PATCH /api/templates/:id/submit`
-- `PATCH /api/templates/:id/review`
-- `PATCH /api/templates/:id/approve`
-- `PATCH /api/templates/:id/revise`
-- `GET /api/audit`
+Open your browser:
 
-## Scope and limitations
+```text
+http://localhost:3000
+```
 
-This is a portfolio/demo application using local JSON-file persistence and simulated user roles. It does not provide authentication, access control, electronic signatures, validated audit-trail immutability, backups, formal testing evidence, regulatory compliance, or integration with a quality management system. Do not enter real personal, confidential, or regulated records.
+No external npm packages are required.
 
-## Manual smoke test
+## Application Workflow
 
-1. Run `npm start` and open the app.
-2. Create a template with a required text field and a dropdown field.
-3. Submit it for review and complete the review.
-4. Approve it, then create a new revision.
-5. Open Audit trail and confirm the actions appear.
-6. Try creating a template with no fields using the API; it should return HTTP 400.
+1. Create a document template.
+2. Configure its fields and validation requirements.
+3. Submit the template for review.
+4. Complete the review process.
+5. Approve the template or return it for revision.
+6. Track workflow activity through the audit trail.
 
-## Resume note
+## Project Structure
 
-Only list this project after personally running the smoke test and being able to explain the API, state transitions, validation, persistence, and limitations. Do not describe it as pharmaceutical software, GDP-compliant, validated, or production-ready.
+```text
+cleardocs-smart-document-manager/
+├── data/
+│   └── store.json
+├── public/
+│   ├── app.js
+│   ├── index.html
+│   └── styles.css
+├── package.json
+├── server.js
+└── README.md
+```
+
+## Scope and Limitations
+
+ClearDocs is an educational workflow prototype. It is not a validated electronic document management system and is not intended for regulated pharmaceutical operations.
+
+Authentication, production-grade authorization, electronic signatures, validated audit-trail controls and formal regulatory qualification are outside the current implementation.
+
+## Author
+
+Sairam Lalgudi  
+B.Tech Computer Science and Engineering  
+SASTRA Deemed University
+
+GitHub: https://github.com/sairam-lalgudi
