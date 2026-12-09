@@ -1,0 +1,173 @@
+{
+  "templates": [
+    {
+      "id": "tpl-e2c46cde",
+      "title": "Equipment Cleaning Log",
+      "department": "Facilities",
+      "description": "Daily equipment cleaning record",
+      "fields": [
+        {
+          "id": "fc8dcae4",
+          "label": "Equipment ID",
+          "type": "text",
+          "required": false,
+          "options": []
+        },
+        {
+          "id": "60ec88c3",
+          "label": "Cleaning Date",
+          "type": "date",
+          "required": false,
+          "options": []
+        },
+        {
+          "id": "efefee4f",
+          "label": "Cleaning Status",
+          "type": "select",
+          "required": false,
+          "options": []
+        }
+      ],
+      "status": "Reviewed",
+      "version": 1,
+      "owner": "Local Demo User",
+      "reviewer": "Quality Reviewer",
+      "approver": "",
+      "createdAt": "2026-12-09T01:44:31.473Z",
+      "updatedAt": "2026-12-09T01:48:01.330Z"
+    },
+    {
+      "id": "tpl-51c32e6a",
+      "title": "SairAM",
+      "department": "CSE",
+      "description": "Storing marks and performances",
+      "fields": [
+        {
+          "id": "06f0f445",
+          "label": "sai123",
+          "type": "text",
+          "required": false,
+          "options": []
+        }
+      ],
+      "status": "Draft",
+      "version": 1,
+      "owner": "Local Demo User",
+      "reviewer": "",
+      "approver": "",
+      "createdAt": "2026-12-09T01:40:36.089Z",
+      "updatedAt": "2026-12-09T01:40:36.089Z"
+    },
+    {
+      "id": "tpl-001",
+      "title": "Equipment Inspection Record",
+      "department": "Facilities",
+      "description": "Routine inspection record for demonstration purposes.",
+      "fields": [
+        {
+          "id": "f1",
+          "label": "Equipment ID",
+          "type": "text",
+          "required": true
+        },
+        {
+          "id": "f2",
+          "label": "Inspection Date",
+          "type": "date",
+          "required": true
+        },
+        {
+          "id": "f3",
+          "label": "Inspection Result",
+          "type": "select",
+          "required": true,
+          "options": [
+            "Pass",
+            "Needs attention",
+            "Fail"
+          ]
+        },
+        {
+          "id": "f4",
+          "label": "Comments",
+          "type": "textarea",
+          "required": false
+        }
+      ],
+      "status": "Approved",
+      "version": 2,
+      "owner": "Demo User",
+      "reviewer": "Quality Reviewer",
+      "approver": "Process Owner",
+      "createdAt": "2026-12-09T01:39:32.841Z",
+      "updatedAt": "2026-12-09T01:39:32.849Z"
+    },
+    {
+      "id": "tpl-002",
+      "title": "Training Attendance Log",
+      "department": "Learning",
+      "description": "Attendance record with reviewer sign-off.",
+      "fields": [
+        {
+          "id": "f5",
+          "label": "Session Name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "id": "f6",
+          "label": "Session Date",
+          "type": "date",
+          "required": true
+        },
+        {
+          "id": "f7",
+          "label": "Participant Count",
+          "type": "number",
+          "required": true
+        }
+      ],
+      "status": "Draft",
+      "version": 1,
+      "owner": "Demo User",
+      "reviewer": "",
+      "approver": "",
+      "createdAt": "2026-12-09T01:39:32.849Z",
+      "updatedAt": "2026-12-09T01:39:32.849Z"
+    }
+  ],
+  "audit": [
+    {
+      "id": "4e3336c5-9176-4297-a2fb-b6cd9cf65600",
+      "action": "Review completed",
+      "templateId": "tpl-e2c46cde",
+      "detail": "Review checks completed",
+      "actor": "Local Demo User",
+      "at": "2026-12-09T01:48:01.330Z"
+    },
+    {
+      "id": "8f9fb05b-fbc0-489a-b0b9-2d7c51054368",
+      "action": "Submitted for review",
+      "templateId": "tpl-e2c46cde",
+      "detail": "Assigned reviewer: Quality Reviewer",
+      "actor": "Local Demo User",
+      "at": "2026-12-09T01:44:38.616Z"
+    },
+    {
+      "id": "6642872e-5eee-4b1b-80b7-64db76ee52e5",
+      "action": "Template created",
+      "templateId": "tpl-e2c46cde",
+      "detail": "Equipment Cleaning Log created as version 1",
+      "actor": "Local Demo User",
+      "at": "2026-12-09T01:44:31.473Z"
+    },
+    {
+      "id": "f2462035-2506-499c-a02e-141dfb7636e0",
+      "action": "Template created",
+      "templateId": "tpl-51c32e6a",
+      "detail": "SairAM created as version 1",
+      "actor": "Local Demo User",
+      "at": "2026-12-09T01:40:36.089Z"
+    }
+  ]
+}

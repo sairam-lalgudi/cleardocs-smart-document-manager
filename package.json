@@ -1,0 +1,9 @@
+{
+  "name": "smart-document-template-manager",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A learning project for structured digital templates, review workflows, version history and audit trails.",
+  "main": "server.js",
+  "scripts": {"start": "node server.js", "check": "node --check server.js && node --check public/app.js"},
+  "engines": {"node": ">=18"}
+}
