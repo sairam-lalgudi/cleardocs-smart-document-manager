@@ -91,3 +91,17 @@ B.Tech Computer Science and Engineering
 SASTRA Deemed University
 
 GitHub: https://github.com/sairam-lalgudi
+
+## Application Screenshots
+
+### Dashboard
+
+![ClearDocs Dashboard](public/screenshots/dashboard.jpg)
+
+### Template Management
+
+![ClearDocs Templates](public/screenshots/templates.jpg)
+
+### Audit Trail
+
+![ClearDocs Audit Trail](public/screenshots/audit-trail.jpg)
